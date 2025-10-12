@@ -16,27 +16,20 @@
 - BArch., Architectural Design - University Queensland (UQ) (2017)
 
 ### Work Experience
-### Research Fellow — *Bond University* (Aug 2024 – Present)
+### Research Assistant — *Collaborative Architecture Robotics Lab (CARL), Queensland University of Technology* (Sep 2025 – Present)
+- Assisted in developing real-time interaction systems for collaborative robots in fabrication tasks.  
+- Conducted data capture and co-design sessions for robot–human collaboration studies.  
+
+### Research Assistant — *Australian Cobotics Centre (ACC)* (Project 2.7 — Robotic Intention Visualisation) (Jan 2025 – Present)
+- Designed and implemented visual communication interfaces for collaborative robots (UR10).  
+- Investigated perception and legibility of robotic intentions through LEDs, AR overlays, and dynamic cues.  
+- Contributed to experimental design, participant studies, and documentation of collaborative fabrication workflows.
+- 
+### Research Fellow — *Bond University* (Aug 2024 – April 2025)
 - Documented robotic weaving workflows and compression-test results for coreless fibre panels.  
 - Designed and fabricated custom robotic end-effectors.  
 - Developed automated form-finding solvers within Grasshopper, integrating robot workspace constraints.  
 - Created robotic winding routines for carbon-fibre composite structures.  
-
-### Research Assistant — *Collaborative Architecture Robotics Lab (CARL), Queensland University of Technology* (Jun 2023 – Dec 2023)
-- Assisted in developing real-time interaction systems for collaborative robots in fabrication tasks.  
-- Supported motion-capture integration and feedback visualization for multi-agent HRC setups.  
-- Conducted data capture and co-design sessions for robot–human collaboration studies.  
-
-### Research Assistant — *Australian Cobotics Centre (ACC)* (Project 2.7 — Robotic Intention Visualisation) (Jan 2024 – Jun 2024)
-- Designed and implemented visual communication interfaces for collaborative robots (UR10 / ABB GoFa).  
-- Investigated perception and legibility of robotic intentions through LEDs, AR overlays, and dynamic cues.  
-- Contributed to experimental design, participant studies, and documentation of collaborative fabrication workflows.  
-
-### Research Assistant — *Queensland University of Technology* (Dec 2023 – Jun 2024)
-- Built a real-time, closed-loop **human–robot interaction** (HRI) system in Grasshopper.  
-- Provided technical assistance throughout the research study.  
-- Authored documentation to support the lead researcher.  
-- Designed a custom end effector for the project.  
 
 ### Projects
 - Github Repo for Architectural Design-Fabrication
