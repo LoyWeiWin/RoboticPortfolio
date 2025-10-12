@@ -11,7 +11,7 @@
 - **Research Methods:** Co-design, Bodystorming, Post-phenomenology, Ethnographic observation
   
 ### Education
-- Ph.D., Interaction Design - Queensland University of Technology (QUT) (on-going)
+- Ph.D., Interaction Design - Queensland University of Technology (QUT) (2025)
 - MArch., Architecture - University Queensland (UQ) (2019)
 - BArch., Architectural Design - University Queensland (UQ) (2017)
 
