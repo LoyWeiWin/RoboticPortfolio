@@ -24,7 +24,7 @@
 - Designed and implemented visual communication interfaces for collaborative robots (UR10).  
 - Investigated perception and legibility of robotic intentions through LEDs, AR overlays, and dynamic cues.  
 - Contributed to experimental design, participant studies, and documentation of collaborative fabrication workflows.
-- 
+
 ### Research Fellow — *Bond University* (Aug 2024 – April 2025)
 - Documented robotic weaving workflows and compression-test results for coreless fibre panels.  
 - Designed and fabricated custom robotic end-effectors.  
@@ -47,7 +47,7 @@
 ## Talks & Lectures
 - *Industry Engagement Lecture*, **BVN**, May 2024  
 - *Industry Engagement Lecture*, **Architectus & Conrad Gargett**, Aug 2024  
-- Guest lecturer and workshop facilitator at **CAADRIA 2024** and **OzCHI 2023–2024**.  
+- *Workshop facilitator*, at **CAADRIA 2024**.  
 
 ---
 
@@ -57,7 +57,7 @@
 - **Loy, W. W., Donovan, J., & Belek Fialho Teixeira, M.** (2025). *Exploring AR-enabled human–robot collaboration (HRC) system for exploratory collaborative assembly tasks.*  
   *Construction Robotics*, 9(2). [https://doi.org/10.1007/s41693-025-00182-9](https://doi.org/10.1007/s41693-025-00182-9)
 - **Johansen, S. S., Browning, Y., Brumpton, A., Vermeulen, J., Loy, W. W., Donovan, J., & Rittenbruch, M.** (2025).  
-  *Embodied Composition for Imagining Robotic Sound Space.* In *Proceedings of the 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI 2025)*, 75–83.
+  *Embodied Composition for Imagining Robotic Sound Space.* In *Proceedings of the 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI 2025)*, 75–83. [https://doi.org/10.1109/HRI61500.2025.10973808](https://doi.org/10.1109/HRI61500.2025.10973808)
 - **Loh, P. L. L., Loy, W. W., & Talebian, N.** (2025).  
   *Robotic Winding and Structural Testing of Carbon Fibre Composite Panels.* In *Architectural Informatics: Proceedings of the 30th CAADRIA Conference*, Vol. 2, 233–242.
 
